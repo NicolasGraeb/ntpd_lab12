@@ -1,0 +1,130 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="Eslint" enabled="true" level="WARNING" enabled_by_default="true" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="annotated-types" />
+          <option value="anyio" />
+          <option value="bcrypt" />
+          <option value="certifi" />
+          <option value="charset-normalizer" />
+          <option value="click" />
+          <option value="colorama" />
+          <option value="dnspython" />
+          <option value="ecdsa" />
+          <option value="email_validator" />
+          <option value="et_xmlfile" />
+          <option value="fastapi" />
+          <option value="fastapi-cli" />
+          <option value="greenlet" />
+          <option value="h11" />
+          <option value="httpcore" />
+          <option value="httptools" />
+          <option value="httpx" />
+          <option value="idna" />
+          <option value="itsdangerous" />
+          <option value="Jinja2" />
+          <option value="markdown-it-py" />
+          <option value="MarkupSafe" />
+          <option value="mdurl" />
+          <option value="numpy" />
+          <option value="openpyxl" />
+          <option value="orjson" />
+          <option value="pandas" />
+          <option value="pillow" />
+          <option value="psycopg2-binary" />
+          <option value="pydantic" />
+          <option value="pydantic-extra-types" />
+          <option value="pydantic-settings" />
+          <option value="pydantic_core" />
+          <option value="python-dateutil" />
+          <option value="python-jose" />
+          <option value="requests" />
+          <option value="rich" />
+          <option value="rich-toolkit" />
+          <option value="SQLAlchemy" />
+          <option value="sqlmodel" />
+          <option value="starlette" />
+          <option value="typer" />
+          <option value="typing-inspection" />
+          <option value="uvicorn" />
+          <option value="watchfiles" />
+          <option value="zpl" />
+          <option value="reportlab" />
+          <option value="gunicorn" />
+          <option value="pyodbc" />
+          <option value="absl-py" />
+          <option value="fsspec" />
+          <option value="grpcio" />
+          <option value="Markdown" />
+          <option value="protobuf" />
+          <option value="setuptools" />
+          <option value="stable_baselines3" />
+          <option value="tensorboard" />
+          <option value="tensorboard-data-server" />
+          <option value="torch" />
+          <option value="torchaudio" />
+          <option value="torchvision" />
+          <option value="cloudpickle" />
+          <option value="contourpy" />
+          <option value="cycler" />
+          <option value="Farama-Notifications" />
+          <option value="filelock" />
+          <option value="fonttools" />
+          <option value="gymnasium" />
+          <option value="kiwisolver" />
+          <option value="matplotlib" />
+          <option value="mpmath" />
+          <option value="networkx" />
+          <option value="packaging" />
+          <option value="pettingzoo" />
+          <option value="pygame" />
+          <option value="pyparsing" />
+          <option value="six" />
+          <option value="SuperSuit" />
+          <option value="sympy" />
+          <option value="tinyscaler" />
+          <option value="typing_extensions" />
+          <option value="tzdata" />
+          <option value="Werkzeug" />
+          <option value="scikit-learn" />
+          <option value="tqdm" />
+          <option value="pyspark" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyPep8Inspection" enabled="true" level="INFORMATION" enabled_by_default="true">
+      <option name="ignoredErrors">
+        <list>
+          <option value="W292" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyPep8NamingInspection" enabled="true" level="WEAK WARNING" enabled_by_default="true">
+      <option name="ignoredErrors">
+        <list>
+          <option value="N802" />
+          <option value="N803" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyStubPackagesAdvertiser" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="pandas" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="repositories.unified_evaluation_repository.sqlmodel" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="SqlNoDataSourceInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="UnsatisfiedRequirementInspection" enabled="true" level="INFORMATION" enabled_by_default="true" />
+  </profile>
+</component>
